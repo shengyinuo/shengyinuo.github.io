@@ -197,7 +197,7 @@ img { max-width: 100%; }
   font-family: var(--serif);
   font-size: 13px;
   letter-spacing: 0.02em;
-  color: rgba(168,68,58,0.58);
+  color: var(--ink);
   margin: 0;
   line-height: 1.4;
   transition: color .25s ease;
@@ -217,7 +217,7 @@ img { max-width: 100%; }
 }
 .tag::before { content: "#"; opacity: 0.85; margin-right: 1px; }
 .card:hover .tag { color: rgba(168,68,58,0.82); }
-.card:hover .pub { color: rgba(168,68,58,0.82); }
+.card:hover .pub { color: var(--accent); }
 .title {
   font-family: var(--serif);
   font-weight: 600;
